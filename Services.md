@@ -39,6 +39,7 @@ Please use the [original Pubwich documentation](https://github.com/remiprev/pubw
 * [Atom & RSS feeds](ServiceFeed)
 * [Delicious](ServiceDelicious)
 * [Vimeo](ServiceVimeo)
+* [YouTube](ServiceYoutube)
 
 ### PubwichFork legacy
 
@@ -62,4 +63,3 @@ Please use the [original Pubwich documentation](https://github.com/remiprev/pubw
 * [Slideshare](ServiceSlideshare) - _TODO_
 * [Status.net](ServiceStatusnet) - _TODO_
 * [Twitter](ServiceTwitter) - _TODO_
-* [YouTube](ServiceYoutube) - _TODO_
