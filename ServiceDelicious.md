@@ -1,4 +1,6 @@
-The [Delicious](http://delicious.com/) service is a child class of the [Feed service](ServiceFeed), used to simplify configuration.
+# Delicious service class
+
+The Delicious service shows the recent bookmarks from a [Delicious](http://delicious.com/) account. It is a child class of the [Feed service](ServiceFeed), used to simplify configuration.
 
 ## Configuration values
 
