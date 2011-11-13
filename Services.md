@@ -32,10 +32,13 @@ Beside that you need the service class name and an ID to configure service usage
 
 ## List of usable Services
 
+Please use the [original Pubwich documentation](https://github.com/remiprev/pubwich#readme) for services marked with _TODO_. Feel free to extend service descriptions here yourself.
+
 ### PubwichFork supported
 
 * [Atom & RSS feeds](ServiceFeed)
 * [Delicious](ServiceDelicious)
+* [Vimeo](ServiceVimeo)
 
 ### PubwichFork legacy
 
@@ -45,8 +48,6 @@ Beside that you need the service class name and an ID to configure service usage
 
 ### PubwichFork untested
 
-Please use the [original Pubwich documentation](https://github.com/remiprev/pubwich#readme) for services marked with _TODO_. And please, feel free to extend those sites here yourself.
-
 * [Dribbble](ServiceDribbble) - _TODO_
 * [Facebook](ServiceFacebook) - _TODO_
 * [Foursquare](ServiceFoursquare) - _TODO_
@@ -54,12 +55,11 @@ Please use the [original Pubwich documentation](https://github.com/remiprev/pubw
 * [Goodreads](ServiceGoodreads) - _TODO_
 * [Gowalla](ServiceGowalla) - _TODO_
 * [Instapaper](ServiceInstapaper) - _TODO_
-* [Pinboard](Service) - _TODO_
-* [Readernaut](Service) - _TODO_
-* [Readitlater](Service) - _TODO_
-* [Reddit](Service) - _TODO_
-* [Slideshare](Service) - _TODO_
-* [Status.net](Service) - _TODO_
-* [Twitter](Service) - _TODO_
-* [Vimeo](Service) - _TODO_
-* [YouTube](Service) - _TODO_
+* [Pinboard](ServicePinboard) - _TODO_
+* [Readernaut](ServiceReadernaut) - _TODO_
+* [Readitlater](ServiceReaditlater) - _TODO_
+* [Reddit](ServiceReddit) - _TODO_
+* [Slideshare](ServiceSlideshare) - _TODO_
+* [Status.net](ServiceStatusnet) - _TODO_
+* [Twitter](ServiceTwitter) - _TODO_
+* [YouTube](ServiceYoutube) - _TODO_
