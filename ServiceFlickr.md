@@ -9,7 +9,6 @@ The Flickr service shows the recent images from Flickr user profile, Flickr grou
 * **method:** refers to the Flickr image pool what you want to use, currently `FlickrUser`, `FlickrGroup` and `FlickrTags`
 * **key:** your [Flickr-API key](http://www.flickr.com/services/api/keys/)
 * **total:** number of shown images
-* **row:** number of rows in layout (it just adds a `last-in-row` class to the list item)
 
 ### for `FlickrUser`
 
