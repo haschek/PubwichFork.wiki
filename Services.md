@@ -1,0 +1,65 @@
+# PubwichFork services
+
+Pubwich aggregates and integrates service data (e.g. for available feeds or your Twitter stream) via single service classes, currently those services can be classified by:
+
+* **PubwichFork supported:** services which are officially supported by PublichFork
+* **PubwichFork legacy:** services which were originally introduced by Pubwich and successfully tested with PubwichFork
+* **PubwichFork untested:** services supported by Pubwich but currently not tested with PubwichFork _(but probably working, please add bug reports if not)_
+
+## Basic configuration
+
+* title: title of the rendered service box
+* description: description of the service box, in the default template it is used as sub title
+* total: number of items to display
+* cache_limit: number of seconds cache will stay valid for this service
+
+Beside that you need the service class name and an ID to configure service usages:
+
+    $feed_rss = array(
+        'Feed', // service class name
+        'feed_rss', // service id
+        array(
+            // service configuration
+            'title' => 'Polly Blog Stew',
+            'description' => 'Beastie Boys Fanblog',
+            'url' => 'http://pollyblogstew.diving-robot.de/feed/',
+            'contenttype' => 'application/rss+xml',
+            'link' => 'http://pollyblogstew.diving-robot.de/',
+            'cache_limit' => 12 * 60 * 60, // 12h
+            'total' => 3,
+        )
+    );
+
+## List of usable Services
+
+### PubwichFork supported
+
+* [Atom & RSS feeds](ServiceFeed)
+* [Delicious](ServiceDelicious)
+
+### PubwichFork legacy
+
+* [Flickr](ServiceFlickr)
+* [Last.fm](ServiceLastfm)
+* [Text](ServiceText) - _TODO_
+
+### PubwichFork untested
+
+Please use the original Pubwich documentation for services marked with _TODO_. And please, feel free to extend those sites here yourself.
+
+* [Dribbble](ServiceDribbble) - _TODO_
+* [Facebook](ServiceFacebook) - _TODO_
+* [Foursquare](ServiceFoursquare) - _TODO_
+* [Github](ServiceGithub) - _TODO_
+* [Goodreads](ServiceGoodreads) - _TODO_
+* [Gowalla](ServiceGowalla) - _TODO_
+* [Instapaper](ServiceInstapaper) - _TODO_
+* [Pinboard](Service) - _TODO_
+* [Readernaut](Service) - _TODO_
+* [Readitlater](Service) - _TODO_
+* [Reddit](Service) - _TODO_
+* [Slideshare](Service) - _TODO_
+* [Status.net](Service) - _TODO_
+* [Twitter](Service) - _TODO_
+* [Vimeo](Service) - _TODO_
+* [YouTube](Service) - _TODO_
