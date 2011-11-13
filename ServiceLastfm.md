@@ -11,9 +11,16 @@ The Last.fm service allows to create boxes with your recently listened tracks, a
 * **key:** the [Last.fm API key](http://www.last.fm/api/account)
 * **method:** Either `LastFMRecentTracks`, `LastFMWeeklyAlbums`, `LastFMTopAlbums`
 
-There are no special config parameters for `LastFMRecentTracks`, but for `LastFMWeeklyAlbums` and `LastFMTopAlbums` you have:
+There are no special config parameters for `LastFMRecentTracks`.
 
-* **size:** The size of each album covers.
+### for `LastFMWeeklyAlbums`
+
+* **size:** the size of each album covers
+
+### for `LastFMTopAlbums`
+
+* **size:** the size of each album covers
+* **period:** the time period over which to retrieve top albums for, either `overall`, `7day`, `3month`, `6month`, `12month`
 
 ## Template keys
 
