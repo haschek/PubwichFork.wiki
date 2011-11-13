@@ -8,10 +8,10 @@ Pubwich aggregates and integrates service data (e.g. for available feeds or your
 
 ## Basic configuration
 
-* title: title of the rendered service box
-* description: description of the service box, in the default template it is used as sub title
-* total: number of items to display
-* cache_limit: number of seconds cache will stay valid for this service
+* **title:** title of the rendered service box
+* **description:** description of the service box, in the default template it is used as sub title
+* **total:** number of items to display
+* **cache_limit:** number of seconds cache will stay valid for this service
 
 Beside that you need the service class name and an ID to configure service usages:
 
