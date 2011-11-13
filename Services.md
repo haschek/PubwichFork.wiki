@@ -1,4 +1,4 @@
-# PubwichFork services
+# PubwichFork Services
 
 Pubwich aggregates and integrates service data (e.g. for available feeds or your Twitter stream) via single service classes, currently those services can be classified by:
 
@@ -45,7 +45,7 @@ Beside that you need the service class name and an ID to configure service usage
 
 ### PubwichFork untested
 
-Please use the original Pubwich documentation for services marked with _TODO_. And please, feel free to extend those sites here yourself.
+Please use the [original Pubwich documentation](https://github.com/remiprev/pubwich#readme) for services marked with _TODO_. And please, feel free to extend those sites here yourself.
 
 * [Dribbble](ServiceDribbble) - _TODO_
 * [Facebook](ServiceFacebook) - _TODO_
