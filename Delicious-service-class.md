@@ -1,0 +1,23 @@
+The [Delicious](http://delicious.com/) service is a child class of the [Feed service](ServiceFeed), used to simplify configuration.
+
+## Configuration values
+
+* **username:** username of (your) Delicious account, it's the last part of the Delicious URI `http://delicious.com/username`
+* **total:** number of shown bookmarks
+* **title:** title of the rendered service box
+* **description:** description of the service box, default it is used as sub title
+
+### Example configuration
+
+	$delicious = array(
+	    'Delicious', 'bookmarks', array(
+			'username' => 'haschek',
+			'total' => 5,
+			'title' => 'Delicious',
+			'description' => 'latest bookmarks',
+		)
+	);
+
+## Template keys
+
+As the Delicious sevice extending the Feed service, you can use all [Feed service](ServiceFeed) keys + the special Delicious configuration keys in your templates.
