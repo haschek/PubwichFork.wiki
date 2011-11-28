@@ -9,5 +9,5 @@ PubwichFork is an improved version of the original Pubwich application, since Pu
 ### Get Started
 
 * [Install PubwichFork](https://github.com/haschek/PubwichFork#readme)
-* [Add your Social Web Services](SocialWebServices)
+* [Add your Social Web Services](https://github.com/haschek/PubwichFork/wiki/SocialWebServices)
 
