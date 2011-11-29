@@ -40,6 +40,11 @@ It is recommended to configure at least:
 
 You need to configure all web service aggregations in ``config.php`` too. Simply fill the blank spaces with your informations (API keys, usernames, site’s URL, etc.) and modify the arguments passed to Pubwich::setServices(). Some basic examples are included in the configuration file. For an extended documentation please see [Web Service description](SocialWebServices).
 
+### More Options
+
+* [Performance and cache optimization](PerformanceCacheOptimization)
+* Using a proxy server (TODO)
+
 ## Finish Installation
 
 Usually you should be finished here, just test it by calling the URL of your PubwichFork instance in your browser, e.g. if you installed it to ``/var/www/mypubwichfork`` it should be accessable via ``http://localhost/mypubwichfork``.
