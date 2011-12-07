@@ -43,7 +43,7 @@ You need to configure all web service aggregations in ``config.php`` too. Simply
 ### More Options
 
 * [Performance and cache optimization](PerformanceCacheOptimization)
-* Using a proxy server (TODO)
+* [Using a proxy server](UsingProxyServer)
 
 ## Finish Installation
 
