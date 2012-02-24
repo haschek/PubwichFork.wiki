@@ -38,13 +38,13 @@ Please use the [original Pubwich documentation](https://github.com/remiprev/pubw
 
 * [Atom & RSS feeds](ServiceFeed)
 * [Delicious](ServiceDelicious)
+* [Last.fm](ServiceLastfm)
 * [Vimeo](ServiceVimeo)
 * [YouTube](ServiceYoutube)
 
 ### PubwichFork legacy
 
 * [Flickr](ServiceFlickr)
-* [Last.fm](ServiceLastfm)
 * [Text](ServiceText) - _TODO_
 
 ### PubwichFork untested
