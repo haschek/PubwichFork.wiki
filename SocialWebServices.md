@@ -38,6 +38,7 @@ Please use the [original Pubwich documentation](https://github.com/remiprev/pubw
 
 * [Atom & RSS feeds](ServiceFeed)
 * [Delicious](ServiceDelicious)
+* [Github](ServiceGithub)
 * [Last.fm](ServiceLastfm)
 * [Vimeo](ServiceVimeo)
 * [YouTube](ServiceYoutube)
@@ -52,7 +53,6 @@ Please use the [original Pubwich documentation](https://github.com/remiprev/pubw
 * [Dribbble](ServiceDribbble) - _TODO_
 * [Facebook](ServiceFacebook) - _TODO_
 * [Foursquare](ServiceFoursquare) - _TODO_
-* [Github](ServiceGithub) - _TODO_
 * [Goodreads](ServiceGoodreads) - _TODO_
 * [Gowalla](ServiceGowalla) - _TODO_
 * [Instapaper](ServiceInstapaper) - _TODO_
