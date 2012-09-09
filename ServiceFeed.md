@@ -8,7 +8,7 @@ The Feed service is the replacement of the original RSS and Atom service classes
 * **contenttype:** type of the feed, use `application/rss+xml` for RSS feeds and `application/atom+xml` for Atom feeds
 * **link:** the URI of the website the feed is used for
 
-... and the [basic configuration for all services](Services).
+... and the [basic configuration for all services](SocialWebServices).
 
 ### Example configuration
 
