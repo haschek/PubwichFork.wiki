@@ -4,7 +4,7 @@ The Github service can aggregate your recent activities on [Github](http://githu
 
 ## Configuration values
 
-You can configure all [basic options of a service](Services) like `title`, `description`, `total` and `cache_limit` and special Github service options:
+You can configure all [basic options of a service](SocialWebServices) like `title`, `description`, `total` and `cache_limit` and special Github service options:
 
 * **method:** either `GithubRecentActivity`, `GithubRepositories` or `GithubGists`
 
