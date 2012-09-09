@@ -10,6 +10,7 @@ PubwichFork is an open-source PHP Web application that allows you to aggregate y
 
 ### Other Resources
 
+* [Developer Blog at 48techblog](http://blog.eye48.com/tagged/PubwichFork)
 * [Micro-Newsfeed at Identi.ca](http://identi.ca/haschek/tag/pubwichfork)
 * [Screenshots at Flickr](http://www.flickr.com/photos/tags/pubwichfork/)
 * [PubwichFork at Ohloh](http://ohloh.net/p/pubwichfork)
