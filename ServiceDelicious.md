@@ -5,6 +5,7 @@ The Delicious service shows the recent bookmarks from a [Delicious](http://delic
 ## Configuration values
 
 * **username:** username of (your) Delicious account, it's the last part of the Delicious URI `http://delicious.com/username`
+* **tags:** _(optional)_ comma separated list of tags, if you want the feed of bookmarks which are tagged by this keywords
 * **total:** number of shown bookmarks
 * **title:** title of the rendered service box
 * **description:** description of the service box, default it is used as sub title
@@ -14,6 +15,7 @@ The Delicious service shows the recent bookmarks from a [Delicious](http://delic
 	$delicious = array(
 	    'Delicious', 'bookmarks', array(
 			'username' => 'haschek',
+			'tags' => 'web, development',
 			'total' => 5,
 			'title' => 'Delicious',
 			'description' => 'latest bookmarks',
