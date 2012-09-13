@@ -1,10 +1,12 @@
 # PubwichFork Services
 
-Pubwich aggregates and integrates service data (e.g. for available feeds or your Twitter stream) via single service classes, currently those services can be classified by:
+Pubwich aggregates and integrates data from Social Web and Media Services (e.g. Atom/RSS feeds or Twitter streams) via single service classes, currently those services can be classified by:
 
 * **PubwichFork supported:** services which are officially supported by PublichFork
 * **PubwichFork legacy:** services which were originally introduced by Pubwich and successfully tested with PubwichFork
 * **PubwichFork untested:** services supported by Pubwich but currently not tested with PubwichFork _(but probably working, please add bug reports if not)_
+
+A list of all service classes can be found at the end of this document.
 
 ## Basic configuration
 
@@ -40,6 +42,7 @@ Please use the [original Pubwich documentation](https://github.com/remiprev/pubw
 * [Delicious](ServiceDelicious)
 * [Github](ServiceGithub)
 * [Last.fm](ServiceLastfm)
+* [Twitter](ServiceTwitter)
 * [Vimeo](ServiceVimeo)
 * [YouTube](ServiceYoutube)
 
@@ -62,4 +65,3 @@ Please use the [original Pubwich documentation](https://github.com/remiprev/pubw
 * [Reddit](ServiceReddit) - _TODO_
 * [Slideshare](ServiceSlideshare) - _TODO_
 * [Status.net](ServiceStatusnet) - _TODO_
-* [Twitter](ServiceTwitter) - _TODO_
