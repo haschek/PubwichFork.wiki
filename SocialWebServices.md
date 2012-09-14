@@ -41,6 +41,7 @@ Please use the [original Pubwich documentation](https://github.com/remiprev/pubw
 * [Atom & RSS feeds](ServiceFeed)
 * [Delicious](ServiceDelicious)
 * [Github](ServiceGithub)
+* [Identi.ca](ServiceIdenticaFeed)
 * [Last.fm](ServiceLastfm)
 * [Twitter](ServiceTwitter)
 * [Vimeo](ServiceVimeo)
