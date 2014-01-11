@@ -1,11 +1,11 @@
 ## Install PubwichFork
 
-You can download [PubwichFork versions as archive](https://github.com/haschek/PubwichFork/downloads) (recent [version 2.0.rc](https://github.com/downloads/haschek/PubwichFork/2-0-rc.zip)) and unpack all files to your server; or clone it via Git:
+You can download [PubwichFork versions as archive](https://github.com/haschek/PubwichFork/downloads) (recent [version 2.1](https://github.com/downloads/haschek/PubwichFork/pubwichfork.2.1.zip)) and unpack all files to your server; or clone it via Git:
 
     $ git clone git://github.com/haschek/PubwichFork.git pubwichfork
     $ cd pubwichfork
 
-You have to change permissions for the cache folder, it must be writeable for the server user scope. You could grant read/write access to all (anonymous) users but it is recommended to grant this rights only to your user and the user group of your www user.
+You have to change permissions for the cache folder, it must be writeable for the server user scope. You could grant read/write access to all (anonymous) users but it is recommended to grant this rights only to your user and the user group of your www user (for the web server). This example should work under Ubuntu:
 
     $ sudo chown youruser:www-data cache/
     $ sudo chmod 6770 cache/
