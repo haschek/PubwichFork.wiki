@@ -4,6 +4,7 @@ PubwichFork is an open-source PHP Web application that allows you to aggregate y
 
 ## Get Started
 
+* [Install Composer](https://getcomposer.org)
 * [Install & Configure PubwichFork](https://github.com/haschek/PubwichFork/wiki/Install-and-Configure)
 * [Add your Social Web Services](https://github.com/haschek/PubwichFork/wiki/SocialWebServices)
 * Extend it (TODO)
