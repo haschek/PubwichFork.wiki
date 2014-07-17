@@ -7,17 +7,17 @@ You can download [PubwichFork versions as archive](https://github.com/haschek/Pu
 
 You have to change permissions for the cache folder, it must be writeable for the server user scope. You could grant read/write access to all (anonymous) users but it is recommended to grant this rights only to your user and the user group of your www user (for the web server). This example should work under Ubuntu:
 
-    $ sudo chown youruser:www-data cache/
-    $ sudo chmod 6770 cache/
+    $ sudo chown youruser:www-data usr/cache/
+    $ sudo chmod 6770 usr/cache/
 
 ## Configure PubwichFork
 
 ### Configure Application
 
-Copy the config file ``cfg/config.sample.php`` to ``cfg/config.php`` and edit it by following instructions in the the config file.
+Copy the config file ``usr/configuration/config.sample.php`` to ``usr/configuration/config.php`` and edit it by following instructions in the the config file.
 
-    cp cfg/config.sample.php cfg/config.php
-    gedit cfg/config.php
+    cp usr/configuration/config.sample.php usr/configuration/config.php
+    gedit usr/configuration/config.php
 
 It is recommended to configure at least:
 
