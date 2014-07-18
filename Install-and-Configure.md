@@ -1,6 +1,6 @@
 ## Install PubwichFork
 
-You can download [PubwichFork versions as archive](https://github.com/haschek/PubwichFork/downloads) (recent [version 2.1](https://github.com/downloads/haschek/PubwichFork/pubwichfork.2.1.zip)) and unpack all files to your server; or clone it via Git:
+You can download [PubwichFork versions as archive](https://github.com/haschek/PubwichFork/downloads) ([version 2.1](https://github.com/downloads/haschek/PubwichFork/pubwichfork.2.1.zip)) and unpack all files to your server; or clone it via Git:
 
     $ git clone git://github.com/haschek/PubwichFork.git pubwichfork
     $ cd pubwichfork
@@ -9,6 +9,8 @@ You have to change permissions for the cache folder, it must be writeable for th
 
     $ sudo chown youruser:www-data cache/
     $ sudo chmod 6770 cache/
+
+If you do this, for recents versions (3.0+), you will need [Bower](http://bower.io/).
 
 ## Configure PubwichFork
 
