@@ -11,6 +11,7 @@ You have to change permissions for the cache folder, it must be writeable for th
     $ sudo chmod 6770 cache/
 
 If you do this, for recents versions (3.0+), you will need [Bower](http://bower.io/).
+
     $ sudo npm install -g bower
 
 ## Configure PubwichFork
