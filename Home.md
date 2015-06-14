@@ -6,7 +6,7 @@ PubwichFork is an open-source PHP Web application that allows you to aggregate y
 
 * [Install & Configure PubwichFork](https://github.com/haschek/PubwichFork/wiki/Install-and-Configure)
 * [Add your Social Web profiles, feeds and channels](https://github.com/haschek/PubwichFork/wiki/SocialWebServices)
-* [Add your own Themes, Filters and Services](https://github.com/haschek/PubwichFork/wiki/ExtendPubwichFork)
+* [Add your own Themes, Filters and Services](https://github.com/haschek/PubwichFork/wiki/Extend-PubwichFork)
 
 ### Other Resources
 
