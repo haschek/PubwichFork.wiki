@@ -40,29 +40,25 @@ Please use the [original Pubwich documentation](https://github.com/remiprev/pubw
 
 * [Atom & RSS feeds](ServiceFeed)
 * [Delicious](ServiceDelicious)
+* [Flickr](ServiceFlickr)
 * [Github](ServiceGithub)
-* [Identi.ca](ServiceIdenticaFeed)
+* [GNU social](ServiceGnusocial)
 * [Last.fm](ServiceLastfm)
 * [Twitter](ServiceTwitter)
 * [Vimeo](ServiceVimeo)
 * [YouTube](ServiceYoutube)
+* [Dribbble](ServiceDribbble) - _TODO_
+* [Facebook](ServiceFacebook) - _TODO_
+* [Reddit](ServiceReddit) - _TODO_
+* [Pinboard](ServicePinboard) - _TODO_
 
 ### PubwichFork legacy
 
-* [Flickr](ServiceFlickr)
 * [Text](ServiceText) - _TODO_
 
 ### PubwichFork untested
 
-* [Dribbble](ServiceDribbble) - _TODO_
-* [Facebook](ServiceFacebook) - _TODO_
 * [Foursquare](ServiceFoursquare) - _TODO_
 * [Goodreads](ServiceGoodreads) - _TODO_
-* [Gowalla](ServiceGowalla) - _TODO_
 * [Instapaper](ServiceInstapaper) - _TODO_
-* [Pinboard](ServicePinboard) - _TODO_
-* [Readernaut](ServiceReadernaut) - _TODO_
-* [Readitlater](ServiceReaditlater) - _TODO_
-* [Reddit](ServiceReddit) - _TODO_
 * [Slideshare](ServiceSlideshare) - _TODO_
-* [Status.net](ServiceStatusnet) - _TODO_
