@@ -32,7 +32,7 @@ The YouTube service shows liked and uploaded videos from a [YouTube](http://yout
 * **media_medium_url:** URL of medium sized thumbnail
 * **media_high_url:** URL of bigger thumbnail
 * **media_standard_url:** URL of biggest preview images
-* **videoid** => $title,
-* **link** => $title,
+* **videoid:** id of the video, as in `https://www.youtube.com/watch?v=videoid`
+* **link:** URL of the Youtube video
 
 A video don't provide always all thumbnail sizes.
