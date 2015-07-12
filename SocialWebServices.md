@@ -40,6 +40,7 @@ Please use the [original Pubwich documentation](https://github.com/remiprev/pubw
 
 * [Atom & RSS feeds](ServiceFeed)
 * [Delicious](ServiceDelicious)
+* [Facebook](ServiceFacebook)
 * [Flickr](ServiceFlickr)
 * [Github](ServiceGithub)
 * [GNU social](ServiceGnusocial)
@@ -48,7 +49,6 @@ Please use the [original Pubwich documentation](https://github.com/remiprev/pubw
 * [Vimeo](ServiceVimeo)
 * [YouTube](ServiceYoutube)
 * [Dribbble](ServiceDribbble) - _TODO_
-* [Facebook](ServiceFacebook) - _TODO_
 * [Reddit](ServiceReddit) - _TODO_
 * [Pinboard](ServicePinboard) - _TODO_
 
