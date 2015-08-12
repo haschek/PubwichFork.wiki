@@ -8,6 +8,7 @@ The Flickr service shows the recent images from Flickr user profile, Flickr grou
 * **description:** text of service box description, default used as subtitle
 * **method:** refers to the Flickr image pool what you want to use, currently `FlickrUser`, `FlickrGroup` and `FlickrTags`
 * **key:** your [Flickr-API key](http://www.flickr.com/services/api/keys/)
+* **size:** the size of the image, e.g. s (square 75px), q (square 150px), t (thumbnail 100px), m (small 240px), n (small 320px), z (middle 640px), c (middle 800px)
 * **total:** number of shown images
 
 ### for `FlickrUser`
@@ -26,4 +27,6 @@ The Flickr service shows the recent images from Flickr user profile, Flickr grou
 
 ## Template keys
 
-_TODO_
+* **title:** given image title
+* **link:** URL of the flickr page of the image
+* **photo:** URL of the image (for the configured size)
