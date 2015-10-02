@@ -39,11 +39,13 @@ Please use the [original Pubwich documentation](https://github.com/remiprev/pubw
 ### PubwichFork supported
 
 * [Atom & RSS feeds](ServiceFeed)
+* [Bandsintown](ServiceBandsintown)
 * [Delicious](ServiceDelicious)
 * [Facebook](ServiceFacebook)
 * [Flickr](ServiceFlickr)
 * [Github](ServiceGithub)
 * [GNU social](ServiceGnusocial)
+* [Instagram](ServiceInstagram)
 * [Last.fm](ServiceLastfm)
 * [Twitter](ServiceTwitter)
 * [Vimeo](ServiceVimeo)
