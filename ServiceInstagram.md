@@ -14,7 +14,7 @@ The Instagram service aggregates the recent media from a [Instagram](https://ins
 
 	$instagram = array(
 	    'Instagram', 'instagram', array(
-			'username' => 'h45ch3k', // https://instagram.com/username/
+			'username' => 'username', // from https://instagram.com/username/
 			'client_id' => 'xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx', // https://instagram.com/developer/clients/register/
 			'total' => 8,
 			'title' => 'Instagram',
