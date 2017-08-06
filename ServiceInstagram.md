@@ -5,7 +5,11 @@ The Instagram service aggregates the recent media from a [Instagram](https://ins
 ## Configuration values
 
 * **username:** your Instagram username
-* **client_id:** the id string of [your Instagram client](https://instagram.com/developer/clients/manage/) (it's easy to register one)
+* **access_token:** the access token of your instagram client authorized by your Instagram user:
+  1. Create your [your Instagram client](https://instagram.com/developer/clients/manage/) (it's easy to register one).
+  2. Add a redirect URL under the security options (use a URL that you control, e.g. your homepage or the URL you use for your PubwichFork installation) and allow implicit OAuth.
+  3. Use the [implicit OAuth workflow of Instagram](https://www.instagram.com/developer/authentication/): ``https://api.instagram.com/oauth/authorize/?client_id=YOUR-CLIENT-ID&redirect_uri=YOUR-REDIRECT-URI&scope=basic+public_content&response_type=token``
+  4. use the access token from `YOUR-REDIRECT-URI#access_token=YOUR-ACCESS-TOKEN`
 
 ... and the [basic configuration for all services](SocialWebServices).
 
@@ -15,7 +19,7 @@ The Instagram service aggregates the recent media from a [Instagram](https://ins
 	$instagram = array(
 	    'Instagram', 'instagram', array(
 			'username' => 'username', // from https://instagram.com/username/
-			'client_id' => 'xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx', // https://instagram.com/developer/clients/register/
+			'access_token' => 'xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx',
 			'total' => 8,
 			'title' => 'Instagram',
 			'description' => 'recent media'
